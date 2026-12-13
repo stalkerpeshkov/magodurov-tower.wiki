@@ -11,14 +11,20 @@
 | Раздел | Что внутри |
 |---|---|
 | [Герои](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%93%D0%B5%D1%80%D0%BE%D0%B8) | Четыре героя, стартовые характеристики, экипировка и пассивки всех героев |
-| [Предметы](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D1%8B) | 33 предмета: эффекты, редкость, доступность, повторные копии |
+| [Предметы](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D1%8B) | 34 предмета: эффекты, редкость, доступность, повторные копии |
 | [Противники](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%BA%D0%B8) | 19 врагов, этажи появления, характеристики и специальные приёмы |
-| [Боссы](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%91%D0%BE%D1%81%D1%81%D1%8B) | Семь боссов, расписание встреч и особенности боя |
+| [Боссы](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%91%D0%BE%D1%81%D1%81%D1%8B) | Восемь боссов, расписание встреч и особенности боя |
 | [Механики](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9C%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%BA%D0%B8) | Урон, броня, скорость, мультикаст, критические удары, вампиризм и лечение |
 | [Награды и рэроллы](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9D%D0%B0%D0%B3%D1%80%D0%B0%D0%B4%D1%8B-%D0%B8-%D1%80%D1%8D%D1%80%D0%BE%D0%BB%D0%BB%D1%8B) | Выбор из трёх карт, особые этажи, веса выпадения и два рэролла |
 | [Локации](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9B%D0%BE%D0%BA%D0%B0%D1%86%D0%B8%D0%B8) | Пять декораций башни |
 
-## Что изменилось в 0.4.0 · Лютое ребалансиво
+## 0.4.5 · Патч года
+
+[Гастролёры из Вайс-Сити](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%91%D0%BE%D1%81%D1%81%D1%8B#%D0%B3%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%BB%D1%91%D1%80%D1%8B-%D0%B8%D0%B7-%D0%B2%D0%B0%D0%B9%D1%81-%D1%81%D0%B8%D1%82%D0%B8) явно перепутали жанры. Пока ты сражаешься с этой парочкой, над их полосой здоровья загораются звёзды розыска. Чем их больше, тем сильнее бьёт дуэт.
+
+Победа открывает шанс найти [«Шестую звезду»](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D1%8B#%D1%88%D0%B5%D1%81%D1%82%D0%B0%D1%8F-%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0). Теперь время может работать и на тебя.
+
+## 0.4.0 · Лютое ребалансиво
 
 У каждого героя теперь есть пассивка. После 30-го этажа враги ускоряются, а «Учебник ОБЖ» позволяет выбрать только один чужой классовый предмет. В бою открой «Моя сборка» рядом с флаской, чтобы проверить бонусы.
 
@@ -40,4 +46,4 @@
 
 ---
 
-Актуально для **0.4.0**, проверено 13 декабря 2026 года. [История обновлений](https://github.com/stalkerpeshkov/magodurov-tower/blob/main/CHANGELOG.md).
+Актуально для **0.4.5**, проверено 13 декабря 2026 года. [История обновлений](https://github.com/stalkerpeshkov/magodurov-tower/blob/main/CHANGELOG.md).
