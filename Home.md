@@ -4,7 +4,7 @@
 
 **Выбери героя, собирай сомнительные артефакты и узнай, что закончится раньше: этажи или твоя удача.**
 
-[▶ Играть в Telegram](https://t.me/MagodurovTowerBot?startapp) · [Играть в браузере](https://stalkerpeshkov.github.io/magodurov-tower/) · [Сообщество в Telegram](https://t.me/+4SA2wq1ey3MyMzJi)
+[▶ Играть в Telegram](https://t.me/MagodurovTowerBot?startapp) · [Сообщество в Telegram](https://t.me/+4SA2wq1ey3MyMzJi)
 
 ## Энциклопедия башни
 
