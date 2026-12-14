@@ -13,7 +13,7 @@
 | [Герои](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%93%D0%B5%D1%80%D0%BE%D0%B8) | Четыре героя, стартовые характеристики, экипировка и пассивки всех героев |
 | [Предметы](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D1%8B) | 34 предмета: эффекты, редкость, доступность, повторные копии |
 | [Противники](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%BA%D0%B8) | 19 врагов, этажи появления, характеристики и специальные приёмы |
-| [Боссы](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%91%D0%BE%D1%81%D1%81%D1%8B) | Восемь боссов, расписание встреч и особенности боя |
+| [Боссы](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%91%D0%BE%D1%81%D1%81%D1%8B) | Десять боссов, расписание встреч и особенности боя |
 | [Механики](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9C%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%BA%D0%B8) | Урон, броня, скорость, мультикаст, критические удары, вампиризм и лечение |
 | [Награды и рэроллы](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9D%D0%B0%D0%B3%D1%80%D0%B0%D0%B4%D1%8B-%D0%B8-%D1%80%D1%8D%D1%80%D0%BE%D0%BB%D0%BB%D1%8B) | Выбор из трёх карт, особые этажи, веса выпадения и два рэролла |
 | [Локации](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9B%D0%BE%D0%BA%D0%B0%D1%86%D0%B8%D0%B8) | Пять декораций башни |
