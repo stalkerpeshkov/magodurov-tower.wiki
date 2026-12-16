@@ -15,9 +15,14 @@
 | [Противники](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9F%D1%80%D0%BE%D1%82%D0%B8%D0%B2%D0%BD%D0%B8%D0%BA%D0%B8) | 19 врагов, этажи появления, характеристики и специальные приёмы |
 | [Боссы](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%91%D0%BE%D1%81%D1%81%D1%8B) | Десять боссов, расписание встреч и особенности боя |
 | [Механики](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9C%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%BA%D0%B8) | Урон, броня, скорость, мультикаст, критические удары, вампиризм и лечение |
-| [Награды и рэроллы](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9D%D0%B0%D0%B3%D1%80%D0%B0%D0%B4%D1%8B-%D0%B8-%D1%80%D1%8D%D1%80%D0%BE%D0%BB%D0%BB%D1%8B) | Выбор из трёх карт, особые этажи, веса выпадения и два рэролла |
+| [Награды и рэроллы](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9D%D0%B0%D0%B3%D1%80%D0%B0%D0%B4%D1%8B-%D0%B8-%D1%80%D1%8D%D1%80%D0%BE%D0%BB%D0%BB%D1%8B) | Выбор из трёх карт, особые этажи, веса выпадения, два рэролла и заморозка |
+| [Стихии и связки](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%A1%D1%82%D0%B8%D1%85%D0%B8%D0%B8-%D0%B8-%D1%81%D0%B2%D1%8F%D0%B7%D0%BA%D0%B8) | Теги предметов, четыре связки и смена активного эффекта |
 | [Запретные коды](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%97%D0%B0%D0%BF%D1%80%D0%B5%D1%82%D0%BD%D1%8B%D0%B5-%D0%BA%D0%BE%D0%B4%D1%8B) | Как находить коды, хранить коллекцию и запускать забеги с запретной магией |
 | [Локации](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%9B%D0%BE%D0%BA%D0%B0%D1%86%D0%B8%D0%B8) | Пять обычных локаций и две особые арены |
+
+## 0.5.1 · Стихии и заморозка
+
+Собирай предметы Молнии, Камня и Жизни, чтобы открыть [четыре связки](https://github.com/stalkerpeshkov/magodurov-tower/wiki/%D0%A1%D1%82%D0%B8%D1%85%D0%B8%D0%B8-%D0%B8-%D1%81%D0%B2%D1%8F%D0%B7%D0%BA%D0%B8). Одну обычную карту можно сохранить на следующий выбор; до ухода с экрана заморозку можно отменить и вернуть заряд. Арена теперь обрамлена каменными панелями сверху и снизу.
 
 ## 0.5.0 · Нажми Enter для бессмертия
 
@@ -61,4 +66,4 @@
 
 ---
 
-Актуально для **0.5.0**, проверено 16 декабря 2026 года. [История обновлений](https://github.com/stalkerpeshkov/magodurov-tower/blob/main/CHANGELOG.md).
+Актуально для **0.5.1**, проверено 16 декабря 2026 года. [История обновлений](https://github.com/stalkerpeshkov/magodurov-tower/blob/main/CHANGELOG.md).
